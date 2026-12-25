@@ -1,0 +1,25 @@
+{
+  "name": "rlof-learnharness",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "RLOF (Reinforcement Learning from Oshi Feedback) — Pure MIT Live2D Cubism 3/4/5 companion plugin for LearnHarness powered by Mochi2D WebGL2.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "learnharness-plugin-api": "file:./.sdk",
+    "linkedom": "^0.18.13",
+    "tsx": "^4.23.12",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+.sdk/
+assets/
+*.moc3
+*.model3.json
+*.physics3.json
+*.motion3.json
+*.exp3.json
+*.pose3.json
+*.webp
+*.log
+.DS_Store
+Thumbs.db
